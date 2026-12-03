@@ -1,0 +1,296 @@
+:root {
+  --rojo: #c62828;
+  --rojo-claro: #ffebee;
+  --texto: #1a1a1a;
+  --gris: #666;
+  --verde: #2e7d32;
+  --borde: #e3e3e3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--texto);
+  background: #fafafa;
+}
+
+h1 {
+  font-size: 1.5rem;
+  margin: 0.2em 0 0.4em;
+}
+
+h2 {
+  font-size: 1.1rem;
+  margin: 1.2em 0 0.5em;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--gris);
+  margin: 10px 0 4px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 10px;
+  font: inherit;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: #fff;
+}
+
+textarea {
+  min-height: 60px;
+}
+
+.contenedor {
+  max-width: 560px;
+  margin: 0 auto;
+  padding: 16px;
+}
+
+.tarjeta {
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  padding: 14px;
+  margin: 12px 0;
+}
+
+.tarjeta > h2:first-child {
+  margin-top: 0;
+}
+
+.fila {
+  display: flex;
+  gap: 8px;
+}
+
+.fila > * {
+  flex: 1;
+}
+
+.texto-chico {
+  font-size: 0.85rem;
+  color: var(--gris);
+}
+
+.ayuda {
+  font-size: 0.8rem;
+  color: var(--gris);
+}
+
+/* Botones */
+
+.btn {
+  display: block;
+  width: 100%;
+  margin: 8px 0;
+  padding: 14px;
+  border: 0;
+  border-radius: 10px;
+  background: #333;
+  color: #fff;
+  font: inherit;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn-rojo { background: var(--rojo); }
+.btn-whatsapp { background: #13803f; }
+.btn-sms { background: #1565c0; }
+.btn-llamar { background: #455a64; }
+.btn-claro { background: #eee; color: #222; }
+
+.btn-icono {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+/* Formulario */
+
+.contacto {
+  position: relative;
+  border: 1px dashed #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 8px 0;
+}
+
+.contacto .quitar {
+  position: absolute;
+  top: 4px;
+  right: 6px;
+  border: 0;
+  background: none;
+  color: #999;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.qr {
+  text-align: center;
+}
+
+.qr canvas {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  image-rendering: pixelated;
+}
+
+.enlace {
+  word-break: break-all;
+  font-size: 0.75rem;
+  background: #f2f2f2;
+  padding: 8px;
+  border-radius: 6px;
+}
+
+/* Pantalla de emergencia */
+
+.encabezado {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 28px 24px 26px;
+  background: var(--rojo);
+  color: #fff;
+  text-align: center;
+}
+
+.encabezado h1 {
+  margin: 0;
+  font-size: 1.9rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.encabezado p {
+  margin: 0;
+  max-width: 420px;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.emergencia .contenedor {
+  padding: 20px;
+}
+
+.estado-ubicacion {
+  margin: 12px 0;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: #fff8e1;
+  font-size: 0.9rem;
+}
+
+.estado-ubicacion.ok { background: #e8f5e9; color: var(--verde); }
+.estado-ubicacion.aviso { background: #fff3e0; color: #8a3c00; }
+.estado-ubicacion.error { background: var(--rojo-claro); color: var(--rojo); }
+
+.progreso {
+  height: 6px;
+  margin-top: 8px;
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+.progreso span {
+  display: block;
+  height: 100%;
+  background: currentColor;
+  transition: width 0.4s;
+}
+
+.mapa {
+  margin-bottom: 12px;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.mapa iframe {
+  display: block;
+  width: 100%;
+  height: 160px;
+  border: 0;
+}
+
+.nombre-contacto {
+  font-size: 1.05rem;
+  font-weight: 700;
+}
+
+.nombre-contacto small {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--gris);
+}
+
+.acciones {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+
+.acciones .btn {
+  margin: 4px 0;
+  padding: 12px 4px;
+  font-size: 0.95rem;
+}
+
+.datos-medicos {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.datos-medicos .completo {
+  grid-column: span 2;
+}
+
+.datos-medicos dt {
+  font-size: 0.75rem;
+  color: #616161;
+}
+
+.datos-medicos dd {
+  margin: 0;
+  font-weight: 700;
+}
+
+.sangre {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 6px;
+  background: var(--rojo-claro);
+  color: var(--rojo);
+  font-size: 1.3rem;
+}
+
+.consejos ul {
+  padding-left: 1.2em;
+}
+
+.consejos li {
+  margin: 4px 0;
+}
