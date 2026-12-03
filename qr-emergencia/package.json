@@ -1,0 +1,24 @@
+{
+  "name": "qr-emergencia",
+  "version": "2.0.0",
+  "private": true,
+  "description": "QR de emergencia para motociclistas con panel de administración",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "jose": "^6.2.19",
+    "next": "^15.5.29",
+    "pg": "^8.23.1",
+    "qrcode": "^1.5.4",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "server-only": "^0.0.1",
+    "zod": "^4.6.7"
+  }
+}

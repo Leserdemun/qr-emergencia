@@ -294,3 +294,141 @@ textarea {
 .consejos li {
   margin: 4px 0;
 }
+
+/* Panel de administración */
+
+.panel {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 20px 16px 40px;
+}
+
+.barra {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.barra h1 {
+  margin: 0;
+}
+
+.marca {
+  text-decoration: none;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--rojo);
+}
+
+.btn-chico {
+  display: inline-block;
+  width: auto;
+  margin: 0;
+  padding: 9px 14px;
+  font-size: 0.9rem;
+}
+
+.buscador {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.buscador input {
+  flex: 1;
+}
+
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  border: 1px solid var(--borde);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.tabla th,
+.tabla td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--borde);
+  text-align: left;
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+.tabla th {
+  background: #f4f4f4;
+  font-size: 0.75rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #555;
+}
+
+.tabla tr:last-child td {
+  border-bottom: 0;
+}
+
+.tabla-caja {
+  overflow-x: auto;
+}
+
+.etiqueta {
+  display: inline-block;
+  padding: 2px 8px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.etiqueta.activo { background: #e8f5e9; color: #1b5e20; }
+.etiqueta.inactivo { background: #eceff1; color: #455a64; }
+
+.aviso-ok,
+.aviso-error {
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin: 12px 0;
+  font-size: 0.9rem;
+}
+
+.aviso-ok { background: #e8f5e9; color: #1b5e20; }
+.aviso-error { background: var(--rojo-claro); color: var(--rojo); }
+
+.columnas {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 16px;
+  align-items: start;
+}
+
+@media (max-width: 760px) {
+  .columnas {
+    grid-template-columns: 1fr;
+  }
+}
+
+.acciones-fila {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.acciones-fila form {
+  margin: 0;
+}
+
+.login {
+  max-width: 380px;
+  margin: 60px auto;
+  padding: 0 16px;
+}
+
+.vacio {
+  padding: 30px;
+  text-align: center;
+  color: var(--gris);
+}
