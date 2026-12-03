@@ -17,3 +17,5 @@ No usa servidor ni base de datos: los datos van dentro del propio QR.
 
 Es un sitio estático. En Vercel basta con importar el repositorio
 (Framework: Other). Tiene que abrirse con https para que funcione la ubicación.
+
+Hecho por SalvaTecCorporation.
