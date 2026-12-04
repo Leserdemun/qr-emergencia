@@ -25,6 +25,14 @@ const encabezados = [
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   poweredByHeader: false,
+  // Los QR de la primera versión apuntaban a /qr-emergencia/#d=...
+  // El navegador conserva el #d=... al redirigir, y la página de inicio lo lee.
+  async redirects() {
+    return [
+      { source: '/qr-emergencia', destination: '/', permanent: true },
+      { source: '/qr-emergencia/:resto*', destination: '/', permanent: true }
+    ];
+  },
   async headers() {
     return [
       { source: '/:path*', headers: encabezados },
